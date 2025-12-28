@@ -1,0 +1,7 @@
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\bin\Debug\ExtensionMethodDemo.exe.config
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\bin\Debug\ExtensionMethodDemo.exe
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\bin\Debug\ExtensionMethodDemo.pdb
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\obj\Debug\ExtensionMethodDemo.csproj.AssemblyReference.cache
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\obj\Debug\ExtensionMethodDemo.csproj.CoreCompileInputs.cache
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\obj\Debug\ExtensionMethodDemo.exe
+D:\DotNetCode\ExtensionMethodDemo\ExtensionMethodDemo\obj\Debug\ExtensionMethodDemo.pdb

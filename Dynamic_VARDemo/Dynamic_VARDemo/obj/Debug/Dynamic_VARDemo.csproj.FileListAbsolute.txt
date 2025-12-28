@@ -1,0 +1,7 @@
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\bin\Debug\Dynamic_VARDemo.exe.config
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\bin\Debug\Dynamic_VARDemo.exe
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\bin\Debug\Dynamic_VARDemo.pdb
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\obj\Debug\Dynamic_VARDemo.csproj.AssemblyReference.cache
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\obj\Debug\Dynamic_VARDemo.csproj.CoreCompileInputs.cache
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\obj\Debug\Dynamic_VARDemo.exe
+D:\DotNETCode\Dynamic_VARDemo\Dynamic_VARDemo\obj\Debug\Dynamic_VARDemo.pdb
